@@ -6,6 +6,11 @@
         font-family: 'destination';
         src: url(fonts/Orange\ Lemonade.otf);
     }
+    @font-face {
+        font-family: 'summer';
+        src: url(fonts/SummerPleasure.otf);
+    }
+
 body {
     margin: 0;
     padding: 0;
@@ -85,22 +90,41 @@ body {
 
 
 
-#main-content1{
+#main-content-body{
     position: absolute;
-    margin-top: 100vh;
+    top: 100vh;
     left: 400px;
     width: calc(100vw - 400px);
-    background-color: #56516D;
- 
+  
 }
 
+#main-content1{
+    background-color: #56516D;
+    padding: 20px 40px;
+    margin: 0;
+}
+
+#main-content2{
+    background-color: #F8A466;
+    padding: 20px 40px;
+    margin: 0;
+}
+
+#main-content3{
+    background-color: #CEB09D;
+    padding: 20px 40px;
+    margin: 0;
+}
 
 
 .main-content-heading{
     color: #ffffff;
-    font-size: 30px;
-    font-weight: 400;
+    font-size: 45px;
+    font-weight: 200;
+    font-family: 'summer', sans-serif;
     text-shadow: 2px 2px 6px rgba(0, 0, 0, 1);
+    margin: 5px 0px;
+    /* border: 2px solid #ffffff; */
 }
 
 .main-content-image{
@@ -109,11 +133,12 @@ body {
     padding:10px;
     border-radius: 20px;
     background-color: whitesmoke;
+    margin: 10px 15px;
     
 }
 
 .main-content-paragraph{
     color: #ffffff;
     font-size: 20px;
-
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
 }
